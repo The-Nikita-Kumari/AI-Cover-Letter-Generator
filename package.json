@@ -1,0 +1,22 @@
+{
+  "name": "ai-cover-letter-generator",
+  "version": "1.0.0",
+  "description": "AI-powered cover letter generator using Google Gemini API",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  },
+  "keywords": [
+    "cover-letter",
+    "ai",
+    "gemini",
+    "generator"
+  ],
+  "author": "",
+  "license": "MIT"
+}

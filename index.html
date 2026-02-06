@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Cover Letter Generator</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Poppins:wght@600;700;800&family=DM+Serif+Display&family=Space+Grotesk:wght@700&family=Raleway:wght@700;800&family=Cardo:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI Cover Letter Generator</h1>
+            <p>Create professional cover letters powered by AI</p>
+        </header>
+
+        <form id="coverLetterForm" class="form-container">
+            <div class="form-group">
+                <label for="candidateName">Full Name <span style="color: red;">*</span></label>
+                <input 
+                    type="text" 
+                    id="candidateName" 
+                    name="candidateName" 
+                    placeholder="John Doe" 
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="jobRole">Job Role <span style="color: red;">*</span></label>
+                <input 
+                    type="text" 
+                    id="jobRole" 
+                    name="jobRole" 
+                    placeholder="Frontend Developer" 
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="companyName">Company Name <span style="color: red;">*</span></label>
+                <input 
+                    type="text" 
+                    id="companyName" 
+                    name="companyName" 
+                    placeholder="Tech Corp" 
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="keySkills">Key Skills (comma-separated) <span style="color: red;">*</span></label>
+                <textarea 
+                    id="keySkills" 
+                    name="keySkills" 
+                    rows="3" 
+                    placeholder="React, JavaScript, CSS, HTML, API Integration" 
+                    required
+                ></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="jobDescription">Job Description (optional)</label>
+                <textarea 
+                    id="jobDescription" 
+                    name="jobDescription" 
+                    rows="4" 
+                    placeholder="Paste the job description here for better results..."
+                ></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">
+                Generate Cover Letter
+            </button>
+        </form>
+
+        <div id="loadingState" class="loading-state hidden">
+            <div class="spinner"></div>
+            <p>Generating your cover letter...</p>
+        </div>
+
+        <div id="resultContainer" class="result-container hidden">
+            <div class="result-header">
+                <h2>Your Cover Letter</h2>
+                <button id="copyBtn" class="btn-copy">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                    Copy to Clipboard
+                </button>
+            </div>
+            <div id="coverLetterOutput" class="cover-letter-output"></div>
+        </div>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
